@@ -1,4 +1,4 @@
-# tidy-table
+# tidytable-csv
 
 Clean a messy CSV in one command and get a before/after report of every fix.
 
